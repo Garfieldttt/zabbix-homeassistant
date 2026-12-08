@@ -1,5 +1,7 @@
 # Zabbix Integration: Home Assistant Monitoring
 
+Blog post (German): https://selfhosted.rzen.at/home-assistant-zabbix/
+
 **Template:** `Home Assistant - Zabbix`
 **Zabbix Version:** 7.0+
 
